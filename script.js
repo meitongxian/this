@@ -95,7 +95,7 @@ function countTime() {
         console.log(count);
         count++;
 
-        if (count >= (categories.length + 1)) {
+        if (count >= (categories.length+1)) {
             clearInterval(timer);
 
             let endCredit = document.querySelector(".end-credit");
